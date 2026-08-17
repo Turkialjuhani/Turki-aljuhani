@@ -1,0 +1,86 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/.npmrc
+5 silly config load:file:/Users/turki/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "work/npm-cache" "--package-lock-only"
+9 verbose logfile logs-max:10 dir:/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/work/npm-cache/_logs/2026-08-17T14_05_29_845Z-
+10 verbose logfile /Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/work/npm-cache/_logs/2026-08-17T14_05_29_845Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly audit bulk request {
+14 silly audit   '@oxc-project/types': [ '0.144.0' ],
+14 silly audit   '@popperjs/core': [ '2.11.8' ],
+14 silly audit   '@rolldown/binding-android-arm64': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-darwin-arm64': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-darwin-x64': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-freebsd-x64': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.2.4' ],
+14 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.2.4' ],
+14 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+14 silly audit   '@vitejs/plugin-react': [ '6.0.5' ],
+14 silly audit   bootstrap: [ '5.3.8' ],
+14 silly audit   'detect-libc': [ '2.1.2' ],
+14 silly audit   fdir: [ '6.5.0' ],
+14 silly audit   fsevents: [ '2.3.3' ],
+14 silly audit   lightningcss: [ '1.33.0' ],
+14 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+14 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+14 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+14 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+14 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+14 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+14 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+14 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+14 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+14 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+14 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+14 silly audit   nanoid: [ '3.3.18' ],
+14 silly audit   picocolors: [ '1.1.1' ],
+14 silly audit   picomatch: [ '4.0.5' ],
+14 silly audit   postcss: [ '8.5.26' ],
+14 silly audit   react: [ '19.2.8' ],
+14 silly audit   'react-dom': [ '19.2.8' ],
+14 silly audit   rolldown: [ '1.2.4' ],
+14 silly audit   scheduler: [ '0.27.0' ],
+14 silly audit   'source-map-js': [ '1.2.1' ],
+14 silly audit   tinyglobby: [ '0.2.17' ],
+14 silly audit   vite: [ '8.2.1' ]
+14 silly audit }
+15 verbose audit error FetchError: request to https://registry.npmjs.org/-/npm/v1/security/advisories/bulk failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+15 verbose audit error     at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+15 verbose audit error     at ClientRequest.emit (node:events:509:28)
+15 verbose audit error     at emitErrorEvent (node:_http_client:109:11)
+15 verbose audit error     at _destroy (node:_http_client:993:9)
+15 verbose audit error     at onSocketNT (node:_http_client:1014:5)
+15 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+15 verbose audit error   code: 'ENOTFOUND',
+15 verbose audit error   errno: 'ENOTFOUND',
+15 verbose audit error   syscall: 'getaddrinfo',
+15 verbose audit error   hostname: 'registry.npmjs.org',
+15 verbose audit error   type: 'system'
+15 verbose audit error }
+16 silly audit error undefined
+17 silly audit report null
+18 warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+18 warn allow-scripts   fsevents@2.3.3 (install: (install scripts present))
+18 warn allow-scripts
+18 warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+19 verbose cwd /Users/turki/Documents/Codex/2026-08-17/IP LOOKUP
+20 verbose os Darwin 25.5.0
+21 verbose node v24.18.0
+22 verbose npm  v11.16.0
+23 verbose exit 0
+24 info ok

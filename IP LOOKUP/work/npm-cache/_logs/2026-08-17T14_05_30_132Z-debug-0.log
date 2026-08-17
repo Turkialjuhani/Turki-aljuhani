@@ -1,0 +1,159 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/.npmrc
+5 silly config load:file:/Users/turki/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm prune
+8 verbose argv "prune" "--cache" "work/npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/work/npm-cache/_logs/2026-08-17T14_05_30_132Z-
+10 verbose logfile /Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/work/npm-cache/_logs/2026-08-17T14_05_30_132Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json missing from lockfile: node_modules/cookie
+15 silly reify mark retired [
+15 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/cookie'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/immer'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/react-redux'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/react-router'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/react-router-dom'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/redux'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/redux-thunk'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/reselect'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/set-cookie-parser'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@reduxjs/toolkit'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/use-sync-external-store'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@standard-schema/spec'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@standard-schema/utils'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@types/use-sync-external-store'
+28 silly reify ]
+29 silly reify moves {
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/cookie': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.cookie-2tslFJhE',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/immer': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.immer-OHnMyEaP',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/react-redux': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.react-redux-sCtNWbvY',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/react-router': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.react-router-Ssdu3qMY',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/react-router-dom': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.react-router-dom-RgesDYh1',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/redux': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.redux-Yg31ChqF',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/redux-thunk': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.redux-thunk-5TtQcUwX',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/reselect': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.reselect-5SiQbL1C',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/set-cookie-parser': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.set-cookie-parser-RelKeuRR',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@reduxjs/toolkit': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@reduxjs/.toolkit-AQPHe1CM',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/use-sync-external-store': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/.use-sync-external-store-QbHM2vQ1',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@standard-schema/spec': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@standard-schema/.spec-TcZybi9N',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@standard-schema/utils': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@standard-schema/.utils-cQNImo4Y',
+29 silly reify   '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@types/use-sync-external-store': '/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/node_modules/@types/.use-sync-external-store-zdvg2CQA'
+29 silly reify }
+30 silly audit bulk request {
+30 silly audit   '@oxc-project/types': [ '0.144.0' ],
+30 silly audit   '@popperjs/core': [ '2.11.8' ],
+30 silly audit   '@rolldown/binding-android-arm64': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-darwin-arm64': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-darwin-x64': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-freebsd-x64': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.2.4' ],
+30 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.2.4' ],
+30 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+30 silly audit   '@vitejs/plugin-react': [ '6.0.5' ],
+30 silly audit   bootstrap: [ '5.3.8' ],
+30 silly audit   'detect-libc': [ '2.1.2' ],
+30 silly audit   fdir: [ '6.5.0' ],
+30 silly audit   fsevents: [ '2.3.3' ],
+30 silly audit   lightningcss: [ '1.33.0' ],
+30 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+30 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+30 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+30 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+30 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+30 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+30 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+30 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+30 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+30 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+30 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+30 silly audit   nanoid: [ '3.3.18' ],
+30 silly audit   picocolors: [ '1.1.1' ],
+30 silly audit   picomatch: [ '4.0.5' ],
+30 silly audit   postcss: [ '8.5.26' ],
+30 silly audit   react: [ '19.2.8' ],
+30 silly audit   'react-dom': [ '19.2.8' ],
+30 silly audit   rolldown: [ '1.2.4' ],
+30 silly audit   scheduler: [ '0.27.0' ],
+30 silly audit   'source-map-js': [ '1.2.1' ],
+30 silly audit   tinyglobby: [ '0.2.17' ],
+30 silly audit   vite: [ '8.2.1' ]
+30 silly audit }
+31 verbose audit error FetchError: request to https://registry.npmjs.org/-/npm/v1/security/advisories/bulk failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+31 verbose audit error     at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+31 verbose audit error     at ClientRequest.emit (node:events:509:28)
+31 verbose audit error     at emitErrorEvent (node:_http_client:109:11)
+31 verbose audit error     at _destroy (node:_http_client:993:9)
+31 verbose audit error     at onSocketNT (node:_http_client:1014:5)
+31 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+31 verbose audit error   code: 'ENOTFOUND',
+31 verbose audit error   errno: 'ENOTFOUND',
+31 verbose audit error   syscall: 'getaddrinfo',
+31 verbose audit error   hostname: 'registry.npmjs.org',
+31 verbose audit error   type: 'system'
+31 verbose audit error }
+32 silly audit error undefined
+33 silly audit report null
+34 silly REMOVE node_modules/@types/use-sync-external-store
+35 silly REMOVE node_modules/@standard-schema/utils
+36 silly REMOVE node_modules/@standard-schema/spec
+37 silly REMOVE node_modules/use-sync-external-store
+38 silly REMOVE node_modules/@reduxjs/toolkit
+39 silly REMOVE node_modules/set-cookie-parser
+40 silly REMOVE node_modules/reselect
+41 silly REMOVE node_modules/redux-thunk
+42 silly REMOVE node_modules/redux
+43 silly REMOVE node_modules/react-router-dom
+44 silly REMOVE node_modules/react-router
+45 silly REMOVE node_modules/react-redux
+46 silly REMOVE node_modules/immer
+47 silly REMOVE node_modules/cookie
+48 warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+48 warn allow-scripts   fsevents@2.3.3 (install: (install scripts present))
+48 warn allow-scripts
+48 warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+49 verbose cwd /Users/turki/Documents/Codex/2026-08-17/IP LOOKUP
+50 verbose os Darwin 25.5.0
+51 verbose node v24.18.0
+52 verbose npm  v11.16.0
+53 verbose exit 0
+54 info ok

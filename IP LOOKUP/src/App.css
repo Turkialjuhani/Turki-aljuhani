@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
+
+:root {
+  font-family: 'Almarai', Tahoma, Arial, sans-serif;
+  color: #1f2937;
+  background: #f8fafc;
+}
+
+html { scroll-behavior: smooth; }
+
+body { min-width: 320px; background: #f8fafc; }
+
+.app-shell { position: relative; isolation: isolate; overflow: hidden; background: #fff; }
+.map-background { position: absolute; inset: 0; z-index: 0; background: #fff; }
+.map-background iframe { width: 100%; height: 100%; border: 0; pointer-events: none; }
+.map-background::after { position: absolute; inset: 0; content: ''; background: rgba(255, 255, 255, 0.7); }
+.app-shell > header, .main-content, .app-shell > footer { position: relative; z-index: 1; }
+.main-content { background: rgba(255, 255, 255, 0.7); }
+
+.site-navbar { background: #212529; }
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 0.55rem;
+  border-radius: 0.55rem;
+  color: #0d6efd;
+  background: #fff;
+  font-size: 0.6rem;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.navbar-brand { font-size: 1.05rem; }
+.brand-title { display: flex; flex-direction: column; gap: 0.12rem; line-height: 1.05; }
+.brand-title small { color: rgba(255, 255, 255, 0.65); font-size: 0.6rem; font-weight: 400; letter-spacing: 0.03em; }
+.navbar .nav-link { font-size: 0.86rem; }
+.navbar .form-control, .navbar .btn { font-size: 0.82rem; }
+
+.lookup-panel { width: min(100%, 760px); }
+
+.eyebrow {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 100vmax;
+  color: #d1d5db;
+  background: #343a40;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.lookup-panel h1 { font-size: clamp(1.55rem, 3vw, 2.1rem); font-weight: 800 !important; letter-spacing: -0.04em; }
+.lookup-panel .text-secondary { font-size: 0.88rem; line-height: 1.9; }
+
+.lookup-form { box-shadow: 0 0.5rem 1.5rem rgba(20, 53, 104, 0.08); }
+.lookup-form .form-control { border-color: #d8e0ec; }
+.lookup-form .form-control:focus { position: relative; z-index: 3; border-color: #86b7fe; box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15); }
+.lookup-button { color: #fff; background: #212529; border-color: #212529; }
+.lookup-button:hover, .lookup-button:focus { color: #fff; background: #343a40; border-color: #343a40; }
+.lookup-button:disabled { color: #fff; background: #4b5157; border-color: #4b5157; }
+
+.result-card { overflow: hidden; border-radius: 1rem; background: #fff; }
+.result-card .card-header { background: #fff !important; }
+.result-card .card-header h2 { font-size: 1rem; font-weight: 800 !important; }
+.result-item { padding: 0.9rem 1rem; border-radius: 0.7rem; background: #f4f7fa; }
+.result-label { display: block; margin-bottom: 0.25rem; color: #6c757d; font-size: 0.82rem; }
+.result-value { display: block; overflow-wrap: anywhere; color: #1e293b; font-size: 0.9rem; font-weight: 700; }
+.footer { border-top: 1px solid #3d434a; background: #212529; }
+.footer .text-secondary { color: #cfd4da !important; }
+.footer p { font-size: 0.75rem; line-height: 1.9; }
+.footer-tech { color: #fff; font-size: 0.7rem !important; font-weight: 700; letter-spacing: 0.04em; }
+.footer-tech span { margin: 0 0.25rem; color: #e25555; }
+
+@media (max-width: 575.98px) {
+  main { align-items: flex-start !important; }
+  .lookup-form { flex-wrap: wrap; gap: 0.65rem; box-shadow: none; }
+  .lookup-form .form-control { flex: 0 0 100%; width: 100%; border-radius: 0.5rem !important; }
+  .lookup-form .btn { flex: 0 0 100%; width: 100%; border-radius: 0.5rem !important; }
+}

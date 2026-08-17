@@ -1,0 +1,245 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/.npmrc
+5 silly config load:file:/Users/turki/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install react-router-dom @reduxjs/toolkit react-redux
+8 verbose argv "install" "--cache" "work/npm-cache" "react-router-dom" "@reduxjs/toolkit" "react-redux"
+9 verbose logfile logs-max:10 dir:/Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/work/npm-cache/_logs/2026-08-17T13_58_05_044Z-
+10 verbose logfile /Users/turki/Documents/Codex/2026-08-17/IP LOOKUP/work/npm-cache/_logs/2026-08-17T13_58_05_044Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest react-router-dom@*
+16 silly packumentCache full:https://registry.npmjs.org/react-router-dom cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/react-router-dom 840ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/react-router-dom set size:undefined disposed:false
+19 silly fetch manifest react@latest
+20 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/react 143ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/react set size:6897881 disposed:false
+23 silly fetch manifest react-dom@latest
+24 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/react-dom 140ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/react-dom set size:9267760 disposed:false
+27 silly fetch manifest @reduxjs/toolkit@*
+28 silly packumentCache full:https://registry.npmjs.org/@reduxjs%2ftoolkit cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@reduxjs%2ftoolkit 453ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/@reduxjs%2ftoolkit set size:undefined disposed:false
+31 silly fetch manifest react-redux@*
+32 silly packumentCache full:https://registry.npmjs.org/react-redux cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/react-redux 157ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/react-redux set size:undefined disposed:false
+35 silly fetch manifest @types/react@^18.2.25 || ^19
+36 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@types%2freact 492ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+39 silly fetch manifest redux@^5.0.0
+40 silly packumentCache full:https://registry.npmjs.org/redux cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/redux 439ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/redux set size:undefined disposed:false
+43 silly placeDep ROOT @reduxjs/toolkit@2.12.0 OK for: ip-lookup@0.0.0 want: *
+44 silly placeDep ROOT react-redux@9.3.0 OK for: ip-lookup@0.0.0 want: *
+45 silly placeDep ROOT react-router-dom@7.18.2 OK for: ip-lookup@0.0.0 want: *
+46 silly fetch manifest @standard-schema/spec@^1.0.0
+47 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec cache-miss
+48 silly fetch manifest @standard-schema/utils@^0.3.0
+49 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2futils cache-miss
+50 silly fetch manifest immer@^11.0.0
+51 silly packumentCache full:https://registry.npmjs.org/immer cache-miss
+52 silly fetch manifest redux@^5.0.1
+53 silly packumentCache full:https://registry.npmjs.org/redux cache-miss
+54 silly fetch manifest redux-thunk@^3.1.0
+55 silly packumentCache full:https://registry.npmjs.org/redux-thunk cache-miss
+56 silly fetch manifest reselect@^5.1.0
+57 silly packumentCache full:https://registry.npmjs.org/reselect cache-miss
+58 silly fetch manifest @types/use-sync-external-store@^0.0.6
+59 silly packumentCache full:https://registry.npmjs.org/@types%2fuse-sync-external-store cache-miss
+60 silly fetch manifest use-sync-external-store@^1.4.0
+61 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store cache-miss
+62 silly fetch manifest react-router@7.18.2
+63 silly packumentCache full:https://registry.npmjs.org/react-router cache-miss
+64 http cache https://registry.npmjs.org/redux 12ms (cache hit)
+65 silly packumentCache full:https://registry.npmjs.org/redux set size:553833 disposed:false
+66 http fetch GET 200 https://registry.npmjs.org/@standard-schema%2fspec 709ms (cache miss)
+67 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec set size:undefined disposed:false
+68 http fetch GET 200 https://registry.npmjs.org/immer 893ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/immer set size:undefined disposed:false
+70 http fetch GET 200 https://registry.npmjs.org/@standard-schema%2futils 1052ms (cache miss)
+71 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2futils set size:undefined disposed:false
+72 http fetch GET 200 https://registry.npmjs.org/reselect 1198ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/reselect set size:undefined disposed:false
+74 http fetch GET 200 https://registry.npmjs.org/@types%2fuse-sync-external-store 1255ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/@types%2fuse-sync-external-store set size:undefined disposed:false
+76 http fetch GET 200 https://registry.npmjs.org/redux-thunk 1295ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/redux-thunk set size:undefined disposed:false
+78 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store 1474ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store set size:undefined disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/react-router 1523ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/react-router set size:undefined disposed:false
+82 silly placeDep ROOT @standard-schema/spec@1.1.0 OK for: @reduxjs/toolkit@2.12.0 want: ^1.0.0
+83 silly placeDep ROOT @standard-schema/utils@0.3.0 OK for: @reduxjs/toolkit@2.12.0 want: ^0.3.0
+84 silly placeDep ROOT immer@11.1.17 OK for: @reduxjs/toolkit@2.12.0 want: ^11.0.0
+85 silly placeDep ROOT redux@5.0.1 OK for: @reduxjs/toolkit@2.12.0 want: ^5.0.1
+86 silly placeDep ROOT redux-thunk@3.1.0 OK for: @reduxjs/toolkit@2.12.0 want: ^3.1.0
+87 silly placeDep ROOT reselect@5.2.0 OK for: @reduxjs/toolkit@2.12.0 want: ^5.1.0
+88 silly fetch manifest react@^18.0 || ^19
+89 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+90 http cache https://registry.npmjs.org/react 9ms (cache hit)
+91 silly packumentCache full:https://registry.npmjs.org/react set size:6897881 disposed:false
+92 silly placeDep ROOT @types/use-sync-external-store@0.0.6 OK for: react-redux@9.3.0 want: ^0.0.6
+93 silly placeDep ROOT use-sync-external-store@1.6.0 OK for: react-redux@9.3.0 want: ^1.4.0
+94 silly fetch manifest react@>=18
+95 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+96 http cache https://registry.npmjs.org/react 8ms (cache hit)
+97 silly packumentCache full:https://registry.npmjs.org/react set size:6897881 disposed:false
+98 silly fetch manifest react-dom@>=18
+99 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+100 http cache https://registry.npmjs.org/react-dom 9ms (cache hit)
+101 silly packumentCache full:https://registry.npmjs.org/react-dom set size:9267760 disposed:false
+102 silly placeDep ROOT react-router@7.18.2 OK for: react-router-dom@7.18.2 want: 7.18.2
+103 silly fetch manifest cookie@^1.0.1
+104 silly packumentCache full:https://registry.npmjs.org/cookie cache-miss
+105 silly fetch manifest set-cookie-parser@^2.6.0
+106 silly packumentCache full:https://registry.npmjs.org/set-cookie-parser cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/set-cookie-parser 451ms (cache miss)
+108 silly packumentCache full:https://registry.npmjs.org/set-cookie-parser set size:undefined disposed:false
+109 http fetch GET 200 https://registry.npmjs.org/cookie 707ms (cache miss)
+110 silly packumentCache full:https://registry.npmjs.org/cookie set size:undefined disposed:false
+111 silly placeDep ROOT cookie@1.1.1 OK for: react-router@7.18.2 want: ^1.0.1
+112 silly placeDep ROOT set-cookie-parser@2.7.2 OK for: react-router@7.18.2 want: ^2.6.0
+113 silly reify moves {}
+114 silly audit bulk request {
+114 silly audit   '@oxc-project/types': [ '0.144.0' ],
+114 silly audit   '@popperjs/core': [ '2.11.8' ],
+114 silly audit   '@rolldown/binding-android-arm64': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-darwin-arm64': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-darwin-x64': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-freebsd-x64': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.2.4' ],
+114 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.2.4' ],
+114 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+114 silly audit   '@vitejs/plugin-react': [ '6.0.5' ],
+114 silly audit   bootstrap: [ '5.3.8' ],
+114 silly audit   'detect-libc': [ '2.1.2' ],
+114 silly audit   fdir: [ '6.5.0' ],
+114 silly audit   fsevents: [ '2.3.3' ],
+114 silly audit   lightningcss: [ '1.33.0' ],
+114 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+114 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+114 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+114 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+114 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+114 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+114 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+114 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+114 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+114 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+114 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+114 silly audit   nanoid: [ '3.3.18' ],
+114 silly audit   picocolors: [ '1.1.1' ],
+114 silly audit   picomatch: [ '4.0.5' ],
+114 silly audit   postcss: [ '8.5.26' ],
+114 silly audit   react: [ '19.2.8' ],
+114 silly audit   'react-dom': [ '19.2.8' ],
+114 silly audit   rolldown: [ '1.2.4' ],
+114 silly audit   scheduler: [ '0.27.0' ],
+114 silly audit   'source-map-js': [ '1.2.1' ],
+114 silly audit   tinyglobby: [ '0.2.17' ],
+114 silly audit   vite: [ '8.2.1' ],
+114 silly audit   '@reduxjs/toolkit': [ '2.12.0' ],
+114 silly audit   'react-redux': [ '9.3.0' ],
+114 silly audit   'react-router-dom': [ '7.18.2' ],
+114 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+114 silly audit   '@standard-schema/utils': [ '0.3.0' ],
+114 silly audit   immer: [ '11.1.17' ],
+114 silly audit   redux: [ '5.0.1' ],
+114 silly audit   'redux-thunk': [ '3.1.0' ],
+114 silly audit   reselect: [ '5.2.0' ],
+114 silly audit   '@types/use-sync-external-store': [ '0.0.6' ],
+114 silly audit   'use-sync-external-store': [ '1.6.0' ],
+114 silly audit   'react-router': [ '7.18.2' ],
+114 silly audit   cookie: [ '1.1.1' ],
+114 silly audit   'set-cookie-parser': [ '2.7.2' ]
+114 silly audit }
+115 http cache set-cookie-parser@https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz 0ms (cache hit)
+116 http cache cookie@https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz 0ms (cache hit)
+117 http cache react-router@https://registry.npmjs.org/react-router/-/react-router-7.18.2.tgz 0ms (cache hit)
+118 http cache reselect@https://registry.npmjs.org/reselect/-/reselect-5.2.0.tgz 0ms (cache hit)
+119 http cache @types/use-sync-external-store@https://registry.npmjs.org/@types/use-sync-external-store/-/use-sync-external-store-0.0.6.tgz 0ms (cache hit)
+120 http cache redux-thunk@https://registry.npmjs.org/redux-thunk/-/redux-thunk-3.1.0.tgz 0ms (cache hit)
+121 http cache redux@https://registry.npmjs.org/redux/-/redux-5.0.1.tgz 0ms (cache hit)
+122 http cache immer@https://registry.npmjs.org/immer/-/immer-11.1.17.tgz 0ms (cache hit)
+123 http cache use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz 0ms (cache hit)
+124 http cache @standard-schema/utils@https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz 0ms (cache hit)
+125 http cache @standard-schema/spec@https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz 0ms (cache hit)
+126 http cache react-router-dom@https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.2.tgz 0ms (cache hit)
+127 http cache react-redux@https://registry.npmjs.org/react-redux/-/react-redux-9.3.0.tgz 0ms (cache hit)
+128 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 0ms (cache hit)
+129 http cache @reduxjs/toolkit@https://registry.npmjs.org/@reduxjs/toolkit/-/toolkit-2.12.0.tgz 0ms (cache hit)
+130 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz. Extracting by manifest.
+131 silly tarball no local data for set-cookie-parser@https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz. Extracting by manifest.
+132 silly tarball no local data for react-router@https://registry.npmjs.org/react-router/-/react-router-7.18.2.tgz. Extracting by manifest.
+133 silly tarball no local data for reselect@https://registry.npmjs.org/reselect/-/reselect-5.2.0.tgz. Extracting by manifest.
+134 silly tarball no local data for @types/use-sync-external-store@https://registry.npmjs.org/@types/use-sync-external-store/-/use-sync-external-store-0.0.6.tgz. Extracting by manifest.
+135 silly tarball no local data for redux@https://registry.npmjs.org/redux/-/redux-5.0.1.tgz. Extracting by manifest.
+136 silly tarball no local data for redux-thunk@https://registry.npmjs.org/redux-thunk/-/redux-thunk-3.1.0.tgz. Extracting by manifest.
+137 silly tarball no local data for immer@https://registry.npmjs.org/immer/-/immer-11.1.17.tgz. Extracting by manifest.
+138 silly tarball no local data for use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz. Extracting by manifest.
+139 silly tarball no local data for @standard-schema/utils@https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz. Extracting by manifest.
+140 silly tarball no local data for @standard-schema/spec@https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz. Extracting by manifest.
+141 silly tarball no local data for react-router-dom@https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.2.tgz. Extracting by manifest.
+142 silly tarball no local data for react-redux@https://registry.npmjs.org/react-redux/-/react-redux-9.3.0.tgz. Extracting by manifest.
+143 silly tarball no local data for @reduxjs/toolkit@https://registry.npmjs.org/@reduxjs/toolkit/-/toolkit-2.12.0.tgz. Extracting by manifest.
+144 http fetch GET 200 https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz 225ms (cache miss)
+145 http fetch GET 200 https://registry.npmjs.org/redux-thunk/-/redux-thunk-3.1.0.tgz 224ms (cache miss)
+146 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz 227ms (cache miss)
+147 http fetch GET 200 https://registry.npmjs.org/redux/-/redux-5.0.1.tgz 234ms (cache miss)
+148 http fetch GET 200 https://registry.npmjs.org/reselect/-/reselect-5.2.0.tgz 237ms (cache miss)
+149 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 413ms
+150 silly audit report {}
+151 http fetch GET 200 https://registry.npmjs.org/@types/use-sync-external-store/-/use-sync-external-store-0.0.6.tgz 452ms (cache miss)
+152 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz 716ms (cache miss)
+153 http fetch GET 200 https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.2.tgz 907ms (cache miss)
+154 http fetch GET 200 https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz 942ms (cache miss)
+155 http fetch GET 200 https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz 950ms (cache miss)
+156 http fetch GET 200 https://registry.npmjs.org/react-router/-/react-router-7.18.2.tgz 1102ms (cache miss)
+157 http fetch GET 200 https://registry.npmjs.org/react-redux/-/react-redux-9.3.0.tgz 1108ms (cache miss)
+158 http fetch GET 200 https://registry.npmjs.org/immer/-/immer-11.1.17.tgz 1593ms (cache miss)
+159 http fetch GET 200 https://registry.npmjs.org/@reduxjs/toolkit/-/toolkit-2.12.0.tgz 1974ms (cache miss)
+160 silly ADD node_modules/set-cookie-parser
+161 silly ADD node_modules/cookie
+162 silly ADD node_modules/react-router
+163 silly ADD node_modules/use-sync-external-store
+164 silly ADD node_modules/@types/use-sync-external-store
+165 silly ADD node_modules/reselect
+166 silly ADD node_modules/redux-thunk
+167 silly ADD node_modules/redux
+168 silly ADD node_modules/immer
+169 silly ADD node_modules/@standard-schema/utils
+170 silly ADD node_modules/@standard-schema/spec
+171 silly ADD node_modules/react-router-dom
+172 silly ADD node_modules/react-redux
+173 silly ADD node_modules/@reduxjs/toolkit
+174 silly ADD node_modules/fsevents
+175 warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+175 warn allow-scripts   fsevents@2.3.3 (install: (install scripts present))
+175 warn allow-scripts
+175 warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+176 verbose cwd /Users/turki/Documents/Codex/2026-08-17/IP LOOKUP
+177 verbose os Darwin 25.5.0
+178 verbose node v24.18.0
+179 verbose npm  v11.16.0
+180 verbose exit 0
+181 info ok
